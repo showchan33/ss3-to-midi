@@ -1,0 +1,17 @@
+[project]
+name = "ss3-to-mid"
+version = "0.1.0"
+description = "Convert Singer Song Writer SS3 files to Standard MIDI Files."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+ss3-to-mid = "ss3_to_mid.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
